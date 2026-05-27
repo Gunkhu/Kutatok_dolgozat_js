@@ -1,3 +1,12 @@
+/*
+* File: app.js
+* Author: Csorba Péter
+* Copyright: 2026, Csorba Péter
+* Group: Szoft I/N
+* Date: 2026-05-27
+* Github: https://github.com/Gunkhu
+* Licenc: GNU GPL
+*/
 import * as bootstrap from 'bootstrap'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import './style.css'
